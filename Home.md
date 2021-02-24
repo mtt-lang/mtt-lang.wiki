@@ -6,13 +6,15 @@
 - [Contextual Modal Type Theory][cmtt] by Aleks Nanevski, Frank Pfenning and Brigitte Pientka (2008)
 - [Denotation of contextual modal type theory (CMTT): syntax and metaprogramming][cmtt-semantics] by Murdoch J. Gabbay and Aleks Nanevski (2013)
 - [A Modal Calculus for Effect Handling][nanevski-effects] by Aleks Nanevski (2003)
+- [Recovering Purity with Comonads and Capabilities][comonad-capabilities] by Vikraman Choudhury, Neel Krishnaswami (2020)
 
 [PD2001]: https://www.cs.cmu.edu/~fp/papers/mscs00.pdf
 [DP2001]: https://www.cs.cmu.edu/~fp/papers/jacm00.pdf
 [cmtt]: https://software.imdea.org/~aleks/papers/cmtt/cmtt.pdf
 [cmtt-semantics]: https://software.imdea.org/~aleks/papers/cmtt/cmtt-semantics.pdf
 [nanevski-effects]: https://software.imdea.org/~aleks/papers/effects/CMU-CS-03-149.pdf
+[comonad-capabilities]: https://arxiv.org/abs/1907.07283
 
 ## Related Projects
 - [Beluga](https://github.com/Beluga-lang/Beluga) takes CMTT even further.
-- [Granule](https://granule-project.github.io): graded modal types can be combined with linear types to make resource sensitivity an integral aspect of a programming language, precisely enforcing resource usage throughout the language ([DP2001] is a special case of this system when the grades are removed, or collapsed via the singleton semiring). 
+- [Granule](https://granule-project.github.io): graded modal types can be combined with linear types to make resource sensitivity an integral aspect of a programming language, precisely enforcing resource usage throughout the language ([DP2001] is a special case of this system when the grades are removed or collapsed via the singleton semiring). 
