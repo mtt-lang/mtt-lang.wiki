@@ -3,10 +3,12 @@
 ## Related Papers
 - [A Judgmental Reconstruction of Modal Logic][PD2001] - Frank Pfenning, Rowan Davies (2001)
 - [A Modal Analysis of Staged Computation][DP2001] - Rowan Davies, Frank Pfenning (2001)
-- [Contextual Modal Type Theory][cmtt] by Aleks Nanevski, Frank Pfenning and Brigitte Pientka (2008)
+- [Contextual Modal Type Theory][cmtt] by Aleks Nanevski, Frank Pfenning, and Brigitte Pientka (2008)
 - [Denotation of contextual modal type theory (CMTT): syntax and metaprogramming][cmtt-semantics] by Murdoch J. Gabbay and Aleks Nanevski (2013)
 - [A Modal Calculus for Effect Handling][nanevski-effects] by Aleks Nanevski (2003)
 - [Recovering Purity with Comonads and Capabilities][comonad-capabilities] by Vikraman Choudhury, Neel Krishnaswami (2020)
+- [Dual-context calculi for modal logic][kavvos-dual-context-calculi] by G.A. Kavvos(2020)
+
 
 [PD2001]: https://www.cs.cmu.edu/~fp/papers/mscs00.pdf
 [DP2001]: https://www.cs.cmu.edu/~fp/papers/jacm00.pdf
@@ -14,6 +16,7 @@
 [cmtt-semantics]: https://software.imdea.org/~aleks/papers/cmtt/cmtt-semantics.pdf
 [nanevski-effects]: https://software.imdea.org/~aleks/papers/effects/CMU-CS-03-149.pdf
 [comonad-capabilities]: https://arxiv.org/abs/1907.07283
+[kavvos-dual-context-calculi]: https://arxiv.org/abs/1602.04860
 
 ## Related Projects
 - [Beluga](https://github.com/Beluga-lang/Beluga) takes CMTT even further.
