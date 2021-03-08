@@ -7,7 +7,8 @@
 - [Denotation of contextual modal type theory (CMTT): syntax and metaprogramming][cmtt-semantics] by Murdoch J. Gabbay and Aleks Nanevski (2013)
 - [A Modal Calculus for Effect Handling][nanevski-effects] by Aleks Nanevski (2003)
 - [Recovering Purity with Comonads and Capabilities][comonad-capabilities] by Vikraman Choudhury, Neel Krishnaswami (2020)
-- [Dual-context calculi for modal logic][kavvos-dual-context-calculi] by G.A. Kavvos(2020)
+- [Dual-context calculi for modal logic][kavvos-dual-context-calculi] by G.A. Kavvos (2020)
+- [Contextual Modal Types for Algebraic Effects and Handlers][eff-cmtt] by Nikita Zyuzin, Aleksandar Nanevski (2021)
 
 
 [PD2001]: https://www.cs.cmu.edu/~fp/papers/mscs00.pdf
@@ -17,6 +18,7 @@
 [nanevski-effects]: https://software.imdea.org/~aleks/papers/effects/CMU-CS-03-149.pdf
 [comonad-capabilities]: https://arxiv.org/abs/1907.07283
 [kavvos-dual-context-calculi]: https://arxiv.org/abs/1602.04860
+[eff-cmtt]: https://arxiv.org/abs/2103.02976
 
 ## Related Projects
 - [MetaOCaml](http://okmij.org/ftp/ML/MetaOCaml.html) by Oleg Kiselyov.
