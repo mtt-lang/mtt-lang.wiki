@@ -11,6 +11,7 @@
 - [Recovering Purity with Comonads and Capabilities][comonad-capabilities] by Vikraman Choudhury, Neel Krishnaswami (2020)
 - [Dual-context calculi for modal logic][kavvos-dual-context-calculi] by G.A. Kavvos (2020)
 - [Contextual Modal Types for Algebraic Effects and Handlers][eff-cmtt] by Nikita Zyuzin, Aleksandar Nanevski (2021)
+- [Some constructive variants of S4 with the finite model property][s4-finite-model] by Philippe Balbiani, Martín Diéguez, David Fernández-Duque (2021)
 
 [PD2001]: https://www.cs.cmu.edu/~fp/papers/mscs00.pdf
 [DP2001]: https://www.cs.cmu.edu/~fp/papers/jacm00.pdf
@@ -22,6 +23,7 @@
 [eff-cmtt]: https://arxiv.org/abs/2103.02976
 [cocon]: https://arxiv.org/abs/1901.03378v1
 [cocon-semantics]: https://ulrichschoepp.de/Docs/sem_ctx.pdf
+[s4-finite-model]: https://arxiv.org/pdf/2104.15053.pdf
 
 ## Related Projects
 - [MetaOCaml](http://okmij.org/ftp/ML/MetaOCaml.html) by Oleg Kiselyov.
