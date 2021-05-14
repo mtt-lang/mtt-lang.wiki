@@ -12,7 +12,8 @@
 - [Dual-context calculi for modal logic][kavvos-dual-context-calculi] by G.A. Kavvos (2020)
 - [Contextual Modal Types for Algebraic Effects and Handlers][eff-cmtt] by Nikita Zyuzin, Aleksandar Nanevski (2021)
 - [Some constructive variants of S4 with the finite model property][s4-finite-model] by Philippe Balbiani, Martín Diéguez, David Fernández-Duque (2021)
-- [A Modal Type System for Multi-Level Generating Extensions with Persistent Code][gen-ext-2006] by Yosihiro Yuse, Atsushi Igarashi(2006)
+- [A Modal Type System for Multi-Level Generating Extensions with Persistent Code][gen-ext-2006] by Yosihiro Yuse, Atsushi Igarashi (2006)
+- [Run-time Code Generation and Modal-ML][modal-ml-compiler-1998] by Philip Wickline, Peter Lee, Frank Pfenning (1998)
 
 [PD2001]: https://www.cs.cmu.edu/~fp/papers/mscs00.pdf
 [DP2001]: https://www.cs.cmu.edu/~fp/papers/jacm00.pdf
@@ -26,6 +27,7 @@
 [cocon-semantics]: https://ulrichschoepp.de/Docs/sem_ctx.pdf
 [s4-finite-model]: https://arxiv.org/pdf/2104.15053.pdf
 [gen-ext-2006]: http://www.fos.kuis.kyoto-u.ac.jp/~igarashi/papers/pdf/lambdaCB-PPDP06.pdf
+[modal-ml-compiler-1998]: https://www.cs.cmu.edu/~fp/papers/pldi98ccam.pdf
 
 ## Related Projects
 - [MetaOCaml](http://okmij.org/ftp/ML/MetaOCaml.html) by Oleg Kiselyov.
