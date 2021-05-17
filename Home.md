@@ -14,6 +14,9 @@
 - [Some constructive variants of S4 with the finite model property][s4-finite-model] by Philippe Balbiani, Martín Diéguez, David Fernández-Duque (2021)
 - [A Modal Type System for Multi-Level Generating Extensions with Persistent Code][gen-ext-2006] by Yosihiro Yuse, Atsushi Igarashi (2006)
 - [Run-time Code Generation and Modal-ML][modal-ml-compiler-1998] by Philip Wickline, Peter Lee, Frank Pfenning (1998)
+- [Dual-context Modal Logic as Left Adjoint of Fitch-style Modal Logic](https://www.jstage.jst.go.jp/article/ipsjjip/27/0/27_77/_pdf) by Kakutani, Murase, Nishiwaki (2019)
+- [MetaML and multi-stage programming with explicit annotations](https://www.sciencedirect.com/science/article/pii/S0304397500000530) by Taha, Sheard (2000)
+- [Intensionality, Intensional Recursion, and the Gödel-Löb axiom](https://arxiv.org/abs/1703.01288) by G.A. Kavvos (2020)
 
 [PD2001]: https://www.cs.cmu.edu/~fp/papers/mscs00.pdf
 [DP2001]: https://www.cs.cmu.edu/~fp/papers/jacm00.pdf
