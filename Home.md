@@ -17,7 +17,9 @@
 - [Dual-context Modal Logic as Left Adjoint of Fitch-style Modal Logic](https://www.jstage.jst.go.jp/article/ipsjjip/27/0/27_77/_pdf) by Kakutani, Murase, Nishiwaki (2019)
 - [MetaML and multi-stage programming with explicit annotations](https://www.sciencedirect.com/science/article/pii/S0304397500000530) by Taha, Sheard (2000)
 - [Intensionality, Intensional Recursion, and the Gödel-Löb axiom](https://arxiv.org/abs/1703.01288) by G.A. Kavvos (2020)
-
+- [Idris 2: Quantitative Type Theory in Practice](https://arxiv.org/pdf/2104.00480.pdf) - Edwin Brady (2021)
+- [Syntax and Semantics of Quantitative Type Theory](https://bentnib.org/quantitative-type-theory.pdf) - Robert Atkey (2018)
+ 
 [PD2001]: https://www.cs.cmu.edu/~fp/papers/mscs00.pdf
 [DP2001]: https://www.cs.cmu.edu/~fp/papers/jacm00.pdf
 [cmtt]: https://software.imdea.org/~aleks/papers/cmtt/cmtt.pdf
