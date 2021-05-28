@@ -19,6 +19,7 @@
 - [Intensionality, Intensional Recursion, and the Gödel-Löb axiom](https://arxiv.org/abs/1703.01288) by G.A. Kavvos (2020)
 - [Idris 2: Quantitative Type Theory in Practice](https://arxiv.org/pdf/2104.00480.pdf) - Edwin Brady (2021)
 - [Syntax and Semantics of Quantitative Type Theory](https://bentnib.org/quantitative-type-theory.pdf) - Robert Atkey (2018)
+- [Higher-Order Program Generation](https://www.brics.dk/DS/01/4/BRICS-DS-01-4.pdf) [phd-thesis] - Morten Rhiger (2001)
  
 [PD2001]: https://www.cs.cmu.edu/~fp/papers/mscs00.pdf
 [DP2001]: https://www.cs.cmu.edu/~fp/papers/jacm00.pdf
