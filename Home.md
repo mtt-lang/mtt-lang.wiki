@@ -7,6 +7,7 @@
 - [Contextual Modal Type Theory][cmtt] by Aleks Nanevski, Frank Pfenning, and Brigitte Pientka (2008)
 - [Denotation of contextual modal type theory (CMTT): syntax and metaprogramming][cmtt-semantics] by Murdoch J. Gabbay and Aleks Nanevski (2013)
 - [Cocon: Computation in Contextual Type Theory][cocon] by Brigitte Pientka, Andreas Abel, Francisco Ferreira, David Thibodeau, Rebecca Zucchini (2019)
+- [A Type Theory for Defining Logics and Proofs][cocon-model] by Brigitte Pientka, David Thibodeau, Andreas Abel, Francisco Ferreira, Rebecca Zucchini (2019)
 - [Semantical Analysis of Contextual Types][cocon-semantics] by Brigitte Pientka, Ulrich Schöpp(2020)
 - [Recovering Purity with Comonads and Capabilities][comonad-capabilities] by Vikraman Choudhury, Neel Krishnaswami (2020)
 - [Dual-context calculi for modal logic][kavvos-dual-context-calculi] by G.A. Kavvos (2020)
@@ -31,6 +32,7 @@
 [eff-cmtt]: https://arxiv.org/abs/2103.02976
 [cocon]: https://arxiv.org/abs/1901.03378v1
 [cocon-semantics]: https://ulrichschoepp.de/Docs/sem_ctx.pdf
+[cocon-model]: https://arxiv.org/abs/1905.02617
 [s4-finite-model]: https://arxiv.org/pdf/2104.15053.pdf
 [gen-ext-2006]: http://www.fos.kuis.kyoto-u.ac.jp/~igarashi/papers/pdf/lambdaCB-PPDP06.pdf
 [modal-ml-compiler-1998]: https://www.cs.cmu.edu/~fp/papers/pldi98ccam.pdf
