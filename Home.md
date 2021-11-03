@@ -39,6 +39,7 @@
 
 ## Related Projects
 - [MetaOCaml](http://okmij.org/ftp/ML/MetaOCaml.html) by Oleg Kiselyov.
+- [fpottier/metaocaml-hello-world](https://github.com/fpottier/metaocaml-hello-world) - an attempt to demonstrate how to use MetaOCaml (4.11.1+BER) together with Dune.
 - [Beluga](https://github.com/Beluga-lang/Beluga) takes CMTT even further.
 - [Granule](https://granule-project.github.io): graded modal types can be combined with linear types to make resource sensitivity an integral aspect of a programming language, precisely enforcing resource usage throughout the language ([DP2001] is a special case of this system when the grades are removed or collapsed via the singleton semiring). 
 - https://github.com/AndrasKovacs/staged - Experimental staged language with dependent types
